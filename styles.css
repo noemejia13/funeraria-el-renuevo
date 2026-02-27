@@ -1,0 +1,183 @@
+/* --- CSS Elegante Restaurado --- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    padding-bottom: 90px;
+}
+
+/* Header Elegante (Fondo oscuro con línea dorada) */
+.header-principal {
+    background-color: #2c3e50;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 20px 15px;
+    border-bottom: 5px solid #d4af37;
+}
+
+.logo-principal {
+    width: 80px; /* Tamaño elegante */
+    height: auto;
+    margin-right: 20px;
+    background: white; /* Resalta el logo si es necesario */
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.header-texto h1 { font-size: 1.5rem; letter-spacing: 1px; }
+.header-texto p { font-size: 0.85rem; color: #d4af37; margin-top: 5px; }
+
+.contenedor { padding: 15px; max-width: 600px; margin: 0 auto; }
+
+.seccion-titulo {
+    text-align: center;
+    padding: 25px 0 15px;
+    font-size: 1.2rem;
+    color: #2c3e50;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* Paquetes horizontales */
+.paquete-fila {
+    background: white;
+    display: flex;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-left: 6px solid #d4af37;
+    height: 150px;
+}
+
+.paquete-imagen { flex: 1; }
+.paquete-imagen img { width: 100%; height: 100%; object-fit: cover; }
+
+.paquete-detalles {
+    flex: 1.4;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.paquete-detalles h3 { font-size: 1.1rem; color: #2c3e50; }
+.paquete-detalles ul { list-style: none; font-size: 0.8rem; font-weight: 600; }
+.paquete-detalles i { color: #d4af37; margin-right: 6px; }
+
+/* Ajuste para los dos precios (Completo y Económico) */
+.precios-contenedor {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.precio-tag {
+    background: #f1f1f1;
+    color: #2c3e50;
+    font-size: 0.8rem;
+    font-weight: bold;
+    padding: 3px 8px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.precio-tag span {
+    color: #2c3e50;
+    font-weight: 900;
+}
+
+/* Estilo para el bloque de información de servicios */
+.info-servicios {
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px 0;
+    border-bottom: 4px solid #d4af37;
+}
+
+.bloque-servicio h4 {
+    color: #d4af37;
+    margin-bottom: 10px;
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+
+.bloque-servicio ul {
+    list-style: none;
+    font-size: 0.85rem;
+    margin-bottom: 15px;
+}
+
+.bloque-servicio li {
+    margin-bottom: 4px;
+}
+
+/* Fotos Cuadradas una al lado de otra */
+.grid-cuadrado {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.foto-item {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.foto-item img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Facebook Live */
+.alerta-live {
+    background: #1877f2;
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    margin-top: 20px;
+}
+.btn-facebook-link {
+    display: inline-block;
+    margin-top: 10px;
+    background: white;
+    color: #1877f2;
+    padding: 8px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Botones flotantes modernos */
+.barra-contacto {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 15px;
+    z-index: 1000;
+}
+
+.btn-fijo {
+    width: 60px; height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.5rem;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    text-decoration: none;
+}
+.btn-call { background: #2c3e50; }
+.btn-ws { background: #25d366; }
+.btn-map { background: #ea4335; }
